@@ -1,0 +1,38 @@
+# --- Data & large artifacts (source of truth is Google Drive, never git) ---
+data/
+datasets/
+*.csv
+*.tsv
+*.parquet
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.dat
+*.hea
+*.mat
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pkl
+*.joblib
+
+# --- Generated outputs (saved to Drive, not git) ---
+outputs/*
+!outputs/.gitkeep
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/

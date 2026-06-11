@@ -7,7 +7,7 @@ Research codebase for the **EchoNext** dataset, set up for a GitHub ↔ Colab �
 | What | Where |
 |---|---|
 | Code | GitHub (`saadsyedworks/colab_practice`) |
-| Data | Google Drive (`MyDrive/EchoNext - 1.1.1`) |
+| Data | Google Drive (`MyDrive/EchoNext/1.1.1`) |
 | Outputs (metrics, figures, predictions) | Google Drive (`MyDrive/Colab Practice`) |
 | Compute | Google Colab — **temporary**, nothing is trusted to persist there |
 
@@ -42,6 +42,6 @@ dtypes, JSON structure, NumPy shapes, image dimensions, WFDB headers).
 
 ```bash
 python scripts/inspect_data.py \
-    --data-dir "/content/drive/MyDrive/EchoNext - 1.1.1" \
+    --data-dir "/content/drive/MyDrive/EchoNext/1.1.1" \
     --output-dir outputs
 ```

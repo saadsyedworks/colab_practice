@@ -3,10 +3,9 @@
 # Paths below are the Colab/Drive defaults. Edit these (or override on the CLI)
 # to match where your data and outputs actually live.
 #
-# NOTE: the dataset folder name is assumed to be "EchoNext - 1.1.1". Confirm the
-# exact name in the notebook's "list MyDrive" cell and fix it here if different.
+# Dataset lives at MyDrive/EchoNext/1.1.1 (nested folders).
 
-data_dir: "/content/drive/MyDrive/EchoNext - 1.1.1"
+data_dir: "/content/drive/MyDrive/EchoNext/1.1.1"
 output_dir: "outputs"
 
 inspect:
